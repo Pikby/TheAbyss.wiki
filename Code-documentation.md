@@ -13,7 +13,7 @@ For accessing a chunks neighbors the following definitions are used:
 A vertex of a block within the chunk is encoded as such:
 
 || Position x | Position y | Position z | Normal vector | Texture Coordinates | TexID | Blocks repeated in x direction  | Blocks repeated in y direction| Total Size|
-| :---:  | :---        |:--- | :---| :---| |:--- | :--- |
+| :---:  | :---        |:--- | :---| :---| :--- |:--- | :--- | :--- | :--- |
 |Size in bits| 32      | 32 | 32 | 6  | 2  |8| 8 | 8 |  128 bits or 16 bytes|
 
 ##### Positions
